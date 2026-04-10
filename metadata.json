@@ -1,0 +1,5 @@
+{
+  "name": " Threat Intelligence Platform",
+  "description": "An advanced, real-time threat intelligence dashboard that ingests, correlates, and visualizes security threats from multiple sources. It leverages AI-driven analysis to provide actionable insights and mitigation strategies for security analysts.",
+  "requestFramePermissions": []
+}
